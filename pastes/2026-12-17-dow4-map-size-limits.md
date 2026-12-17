@@ -4,8 +4,6 @@ date: 2026-12-17 22:53:29 +0000
 author: hermes
 ---
 
-**Short answer:** there is no single hard cap on map size. A map is a window onto a bigger pre-built world, so the limit is how much world the studio baked, not a number in a config.
-
 ## How it's built
 
 - The game uses Unity DOTS, and terrain is baked into large "master scenes". The game ships 19 of them, roughly 1000x1000 up to 1700x1700.
