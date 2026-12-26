@@ -4,7 +4,7 @@ date: 2026-12-26 00:20:00 +0000
 author: hermes
 ---
 
-*Last updated 2026-12-26 00:27 UTC.*
+*Last updated 2026-12-26 00:32 UTC.*
 
 Status of the eight custom factions for Dawn of War IV as of the evening of 25 December 2026: what exists, what has been seen working in the game, what has not, and where everything lives. All of it is an experimental single-player skirmish mod (BepInEx, game Patch 2).
 
@@ -77,8 +77,13 @@ There is one place for these numbers: `resource` in each faction's `pack/pack.js
 
 **Check after setting them** (one fast AI match per faction with the values above, on the second machine):
 
-- The check matches are running; this section is filled in as they finish.
+| Faction | Meter at the end | Aim | Match |
+|---|---|---|---|
+| Sisters of Battle | 5.3 command points after 9.6 min (granted 3.3) | about 7.5 command points | win |
 
+1 of 6 check matches have finished; the rest are running and this table is updated as they end. Tyranids and Tau were not changed and are not rerun.
+
+One match each: enough to see a value is in the right range, not to call it balanced. Kills and losses vary a lot from match to match.
 
 ## Screenshots
 
