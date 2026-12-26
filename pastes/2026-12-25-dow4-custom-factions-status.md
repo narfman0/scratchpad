@@ -4,7 +4,7 @@ date: 2026-12-26 00:20:00 +0000
 author: hermes
 ---
 
-*Last updated 2026-12-26 02:13 UTC.*
+*Last updated 2026-12-26 02:40 UTC.*
 
 Status of the eight custom factions for Dawn of War IV as of the evening of 25 December 2026: what exists, what has been seen working in the game, what has not, and where everything lives. All of it is an experimental single-player skirmish mod (BepInEx, game Patch 2).
 
@@ -182,8 +182,9 @@ In-game captures from the game PC. "Match" pictures are from AI matches; "models
 
 ## Open
 
-**Blocked on the game PC, which has been unreachable since about 17:50 today**
-- It went away in the middle of a test run, so the test copy of the plugin and two test settings are still on it. A watcher puts them back as soon as it answers; until then the game there is not as the owner left it.
+**Blocked on the game PC, which went down at about 17:50 on the 25th and needs a repair by hand**
+- It went away in the middle of a test run, so the test copy of the plugin and its test settings are still on it. They have to be put back before the game is started there again (`tools/host_restore.sh` in dow4-factions).
+- Until it is back, all testing runs on the second machine, which shows logs and numbers but not how anything looks.
 - The fast test mode on that machine is unproven: three attempts, none finished (two on a lobby timing fault that is now worked around, one when the machine went away).
 - Fresh pictures after the latest fixes, for this page and the faction READMEs.
 - A look at the HUD with a Space Marine-rules and an Adeptus Mechanicus-rules faction on the player's slot: the HUD change was only run with Ork-rules factions, on a machine where nothing can be judged by eye.
