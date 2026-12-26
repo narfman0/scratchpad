@@ -38,17 +38,17 @@ Each faction repository holds the tables (`pack/*.json`) and a README with its o
 
 | Faction | Rules of | Own resource | Models shown in the showcase | Last AI match |
 |---|---|---|---|---|
-| Eldar | Space Marines | Psychic Might | 40 of 40 | won; 23 structures, 9 squads of 6 kinds |
-| Dark Eldar | Orks | Soul Essence | 36 of 38 | won; 26 structures, 15 squads of 6 kinds |
-| Tau Empire | Adeptus Mechanicus | Unity | 36 of 40 | won; 39 structures, 7 squads of 4 kinds |
-| Sisters of Battle | Space Marines | Faith | 36 of 36 | won; 24 structures, 8 squads of 6 kinds |
-| Inquisition | Space Marines | Sanction | 33 of 36 | won; 32 structures, 9 squads of 5 kinds |
-| Chaos Daemons | Orks | Warp Favour | 30 of 33 | won; 25 structures, 18 squads of 7 kinds |
-| Chaos Space Marines | Space Marines | Dark Glory | 36 of 39 | won; 29 structures, 7 squads of 5 kinds |
-| Tyranids (pack) | Orks | Biomass | 29 of 32 | won; 24 structures, 23 squads of 7 kinds |
+| Eldar | Space Marines | Psychic Might | 40 of 40 | won; 16 structures, 8 units of 5 kinds |
+| Dark Eldar | Orks | Soul Essence | 36 of 38 | won; 27 structures, 21 units of 7 kinds |
+| Tau Empire | Adeptus Mechanicus | Unity | 36 of 40 | won; 39 structures, 7 units of 4 kinds |
+| Sisters of Battle | Space Marines | Faith | 36 of 36 | won; 27 structures, 9 units of 4 kinds |
+| Inquisition | Space Marines | Sanction | 33 of 36 | won; 22 structures, 7 units of 4 kinds |
+| Chaos Daemons | Orks | Warp Favour | 30 of 33 | won; 28 structures, 15 units of 4 kinds |
+| Chaos Space Marines | Space Marines | Dark Glory | 36 of 39 | won; 16 structures, 9 units of 5 kinds |
+| Tyranids (pack) | Orks | Biomass | 29 of 32 | won; 24 structures, 23 units of 7 kinds |
 
 - **Showcase**: every unit and building of the faction is spawned and photographed one by one. The models missing from a count are mostly squad-leader variants and, for the Tyranids, three spare models no unit uses. The showcase numbers are from a midday build.
-- **AI match**: the faction's AI on VeryHard with two stock allies against three VeryEasy opponents, on one test map, about ten minutes. Stock allies in the same matches build about 20 to 45 structures and 6 to 20 squads, so the packs are in the same range.
+- **AI match**: the faction's AI on VeryHard with two stock allies against three VeryEasy opponents, on one test map, about ten minutes. Stock allies in the same matches build about 20 to 45 structures and 5 to 20 units, so most packs are in the same range; Eldar and Chaos Space Marines were at the low end for structures in their last match.
 
 ## Resources: the values in use
 
