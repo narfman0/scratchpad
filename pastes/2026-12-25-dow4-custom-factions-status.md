@@ -4,7 +4,7 @@ date: 2026-12-26 00:20:00 +0000
 author: hermes
 ---
 
-*Last updated 2026-12-26 00:59 UTC.*
+*Last updated 2026-12-26 02:13 UTC.*
 
 Status of the eight custom factions for Dawn of War IV as of the evening of 25 December 2026: what exists, what has been seen working in the game, what has not, and where everything lives. All of it is an experimental single-player skirmish mod (BepInEx, game Patch 2).
 
@@ -14,7 +14,7 @@ Status of the eight custom factions for Dawn of War IV as of the evening of 25 D
 - **Each has its own** models and animations, unit pictures, voices, names, unit numbers, and since today its own resource with its own income rule.
 - **Each rides a stock faction's rules** (weapons, abilities, buildings' functions): Space Marines, Orks or Adeptus Mechanicus.
 - **Seen working in matches today**: upgrades, a skirmish AI that builds a normal base and army, the resource rules. Every faction won its test matches (its team on VeryHard against VeryEasy) without a crash.
-- **Not done**: nobody has played any of them by hand yet. READMEs with screenshots per faction are still to write. A few art faults remain. See "Open" below.
+- **Not done**: nobody has played any of them by hand yet. The screenshots are from before the last fixes. A few art faults remain. See "Open" below.
 
 ## Repositories
 
@@ -32,7 +32,7 @@ Status of the eight custom factions for Dawn of War IV as of the evening of 25 D
 | Test driver, custom maps | [dow4-custom-maps](https://github.com/narfman0/dow4-custom-maps) |
 | Notes and guides | [dow4-notes](https://github.com/narfman0/dow4-notes) |
 
-Each faction repository holds only the tables (`pack/*.json`). The converted models, pictures and voices are built locally from the owner's copies of the source games and are in no repository. There is one old `v0.1.0` pre-release on dow4-factions and the Tyranid plugin's `0.1.0`; neither has today's fixes.
+Each faction repository holds the tables (`pack/*.json`) and a README with its own state and two screenshots. The converted models, pictures and voices are built locally from the owner's copies of the source games and are in no repository. There is one old `v0.1.0` pre-release on dow4-factions and the Tyranid plugin's `0.1.0`; neither has today's fixes.
 
 ## The factions
 
@@ -73,7 +73,7 @@ There is one place for these numbers: `resource` in each faction's `pack/pack.js
 - Daemons: down to 0.6 of the first guess (it hit the cap, 69 of 70).
 - Eldar ×2, Sisters ×3.5, Inquisition ×2.2 with the hero value held down: they earned half or less of a stock Space Marine.
 - Tyranids, Tau: unchanged (44 of 70; 7.9 command points).
-- Chaos Space Marines: unchanged and **not measured yet**; its first match with the rule is in the check below.
+- Chaos Space Marines: unchanged; first measured in the check below.
 
 **Check after setting them** (one fast AI match per faction with the values above, on the second machine):
 
@@ -87,6 +87,13 @@ There is one place for these numbers: `resource` in each faction's `pack/pack.js
 | Chaos Space Marines | 5.3 command points after 9.8 min (granted 3.32) | about 7.5 command points | win |
 
 One match each: enough to see a value is in the right range, not to call it balanced. Kills and losses vary a lot from match to match.
+
+## Playing beside other mods
+
+Two changes made late on the 25th so the factions do not collide with other mods:
+
+- **Lobby numbers are handed out when the game starts.** A faction in the lobby is a number, and the game only has room for numbers up to 30. Fixed numbers written into mods collide (ours were 8 to 15; another faction framework uses 6 to 9). Now the number in a pack's `pack.json` is a wish: the pack gets it if it is free, and moves to a free one if another mod's faction shows up with the same number. Tested with a simulated second mod holding three of our numbers: the three packs moved, and a match started on a moved number. Not tested with a real second faction mod; none runs on this game build.
+- **The HUD recolour leaves other mods' elements alone.** It used to shift the tint of every image under the in-game HUD. Now it only touches the game's own pictures. Tested with three planted images of a made-up mod, on an Ork-rules faction: the two with no game picture kept their colour, and no game image lost its tint. The third, which used one of the game's own sprites, was still recoloured: that case cannot be told apart.
 
 ## Screenshots
 
@@ -178,7 +185,8 @@ In-game captures from the game PC. "Match" pictures are from AI matches; "models
 **Blocked on the game PC, which has been unreachable since about 17:50 today**
 - It went away in the middle of a test run, so the test copy of the plugin and two test settings are still on it. A watcher puts them back as soon as it answers; until then the game there is not as the owner left it.
 - The fast test mode on that machine is unproven: three attempts, none finished (two on a lobby timing fault that is now worked around, one when the machine went away).
-- READMEs with in-game screenshots for the seven faction repositories, and fresh pictures after the latest fixes.
+- Fresh pictures after the latest fixes, for this page and the faction READMEs.
+- A look at the HUD with a Space Marine-rules and an Adeptus Mechanicus-rules faction on the player's slot: the HUD change was only run with Ork-rules factions, on a machine where nothing can be judged by eye.
 
 **Faults and gaps**
 - Nobody has played a faction by hand. Everything above is from AI matches and showcases.
