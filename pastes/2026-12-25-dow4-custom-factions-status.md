@@ -4,7 +4,7 @@ date: 2026-12-26 00:20:00 +0000
 author: hermes
 ---
 
-*Last updated 2026-12-26 00:42 UTC.*
+*Last updated 2026-12-26 00:45 UTC.*
 
 Status of the eight custom factions for Dawn of War IV as of the evening of 25 December 2026: what exists, what has been seen working in the game, what has not, and where everything lives. All of it is an experimental single-player skirmish mod (BepInEx, game Patch 2).
 
